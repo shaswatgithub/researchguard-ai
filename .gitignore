@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project specific
+venv/
+.env
+vectorstore/
+logs/*.log
+data/raw/*.pdf
+data/processed/*.json
+.streamlit/secrets.toml
